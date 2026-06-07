@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClOUDE GO — Weather</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">⛅</span>
+            <span class="logo-text">ClOUDE<span class="accent">GO</span></span>
+        </div>
+        <nav class="nav">
+            <span class="nav-tag">v1.0</span>
+            <span class="nav-tag">Live Weather</span>
+        </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+        <div class="hero-text">
+            <p class="tagline">Real-time weather, anywhere on earth.</p>
+        </div>
+
+        <div class="container">
+            <div class="search-bar">
+                <input id="city" type="text" placeholder="Enter city name...">
+                <button id="search-btn">
+                    <span class="btn-icon">🔍</span>
+                    <span class="btn-label">Search</span>
+                </button>
+            </div>
+
+            <div class="weather-info" id="weather-info">
+                <div class="placeholder-text">
+                    <span>🌍</span>
+                    <p>Search a city to see live weather</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>Built by <span class="accent">Supreem</span> · Powered by <span class="accent">CLOUDEGO</span></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
